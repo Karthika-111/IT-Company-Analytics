@@ -45,7 +45,7 @@ This project analyzes HR, project delivery and financial data to understand work
 - `IT Company Analysis.sql` - Business analysis queries using JOIN, GROUP BY, CASE, CTE and Window Functions
 
 ## Dashboard
-![IT Company Dashboard](IT Company Dashboard.png)
+![IT Company Dashboard](IT_Company_Dashboard.png)
 
 ## Key Insights
 - Salary and absenteeism vary significantly across departments
