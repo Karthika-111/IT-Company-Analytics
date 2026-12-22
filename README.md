@@ -7,6 +7,7 @@ This project analyzes HR, project delivery and financial data to understand work
 
 ## Tools Used
 - MySQL
+- python
 - Power BI
 - GitHub
 
