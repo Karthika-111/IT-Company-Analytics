@@ -6,10 +6,11 @@ SQL and Power BI analysis of IT company operations covering employees, attendanc
 This project analyzes HR, project delivery and financial data to understand workforce productivity, absenteeism, project delays, client contribution and pending payments.
 
 ## Tools Used
-- MySQL
-- python
-- Power BI
-- GitHub
+-Microsoft Excel
+-Python - Pandas, Matplotlib
+-Pandas
+-MySQL
+-Power BI, DAX
 
 ## Database Tables
 - employees
