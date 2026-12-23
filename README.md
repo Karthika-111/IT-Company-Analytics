@@ -1,6 +1,6 @@
 # IT Company Analytics
 
-SQL and Power BI analysis of IT company operations covering employees, attendance, performance, projects, clients and finance.
+SQL and Power BI analysis of IT company operations covering employees, attendance, performance, projects, clients, and finance. Data cleaned using Excel and Python.
 
 ## Project Overview
 This project analyzes HR, project delivery and financial data to understand workforce productivity, absenteeism, project delays, client contribution and pending payments.
