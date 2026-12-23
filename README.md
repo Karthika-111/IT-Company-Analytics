@@ -27,7 +27,7 @@ This project analyzes HR, project delivery and financial data to understand work
 - Wrote SQL queries using JOIN, GROUP BY, HAVING, CASE, CTE and RANK() window function
 - Analyzed salary, attendance, absenteeism and employee performance
 - Analyzed project delays, client budget, pending payments and employee allocation
-- Built an interactive Power BI dashboard with KPIs and slicers
+- Built a Power BI dashboard with KPIs, DAX measures and charts
 
 ## Key Analysis
 - Average salary and top earner by department
